@@ -1,0 +1,36 @@
+{
+  "429": {
+    "name": "Dataset A (429 observaciones)",
+    "pearson_r": 0.8994215918012566,
+    "r2": 0.8089591997983059,
+    "equation": "415.1543 + 2.4755*NESMA",
+    "rmse": 902.6773218785089,
+    "mape": 84.78157528527144,
+    "test_result": {
+      "prueba": "Wilcoxon (pareada, no paramétrica por violación de normalidad)",
+      "estadistico": 25510.0,
+      "p_valor": 1.057891019373476e-15,
+      "decision": "Diferencia significativa"
+    }
+  },
+  "45": {
+    "name": "Dataset B (45 observaciones)",
+    "pearson_r": 0.9299283757654632,
+    "r2": 0.8647667840537924,
+    "equation": "13.9527 + 0.5959*NESMA",
+    "rmse": 194.59373023317056,
+    "mape": 23.46594166217143,
+    "test_result": {
+      "prueba": "ANOVA (comparación de errores absolutos entre modelos)",
+      "estadistico": 1.7820292931279538,
+      "p_valor": 0.18534368092664374,
+      "decision": "Sin diferencia significativa"
+    }
+  },
+  "dataset_comparison": {
+    "prueba": "Mann-Whitney U (errores absolutos lineales entre datasets)",
+    "estadistico": 16548.0,
+    "p_valor": 3.08128604060002e-15,
+    "decision": "Diferencia significativa entre datasets"
+  }
+}

@@ -1,0 +1,4 @@
+Prueba,H0,H1,Estadístico,p-valor,Decisión (alpha=0.05),Decisión (α=0.05)
+Shapiro-Wilk,Los residuos provienen de una distribución normal,Los residuos no provienen de una distribución normal,0.5710056056100892,4.138286926899478e-31,Rechazar H0,
+D'Agostino-Pearson,Los residuos provienen de una distribución normal,Los residuos no provienen de una distribución normal,469.7076866628363,1.0098846879356686e-102,,Rechazar H0
+Kolmogorov-Smirnov,Los residuos siguen una distribución normal,Los residuos no siguen una distribución normal,0.2818339772666406,1.229902396391595e-30,,Rechazar H0

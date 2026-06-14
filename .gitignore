@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Entregables personales
+docs/
+REPORTE_*.pdf
+src/generar_pdf.py
+instrucciones_extracted.txt
+outputs/RESUMEN_RESULTADOS.md
